@@ -3,430 +3,491 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DJI Mavic 4 Pro</title>
+    <title>DJI Mavic 4 Pro — Product Showcase</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="./css/Assig3.css">
+    <link rel="stylesheet" href="./Assig3.css">
 </head>
 <body>
-    <!-- start navbar -->
-    <div class="navbar">
-        <div class="container">
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
             <div class="logo">
-                <h2 id="logo">DJI Mavic 4 Pro</h2>
+                <a id="logo" href="#home">DJI Mavic 4 Pro</a>
             </div>
-            <div class="links">
+            <nav class="links" aria-label="Main Navigation">
                 <ul>
-                    <li><a id="nav-home" href="#Home"> home</a></li>
-                    <div class="link-nav"><li><a  href="#Specification">Specification</a></li>
-                    <li><a href="#Rating&Reviews">Rating&Reviews</a></li>
-                    <li><a href="#Related Product">Related Product</a></li></div>
+                    <li><a id="nav-home" href="#home">Home</a></li>
+                    <li><a href="#Specification">Specification</a></li>
+                    <li><a href="#RatingReviews">Rating &amp; Reviews</a></li>
+                    <li><a href="#RelatedProduct">Related Product</a></li>
                 </ul>
-            </div>
+            </nav>
         </div>
-        <div class="clr"></div>
-    </div>
-    <!-- end navbar -->
-    <!-- start hero -->
-    <div class="Hero" id="home">
-        <div class="container2">
-            
-            <div class="img">
-                <p class="badges">-12%OFF</p>
-             <img src="./imag/photo_2025-12-17_23-07-56.jpg" alt="">
-            </div>
-            <div class="text">
-                <div class="shipping">
-                <p >Professional</p>
-                <p >In Stock</p>
-                <p >Free Shipping</p>
-                <div class="clr"></div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-media">
+                    <span class="badge-discount">-12% OFF</span>
+                    <img src="./photo_2025-12-17_23-07-56.jpg" alt="DJI Mavic 4 Pro Drone">
                 </div>
-                <h1>DJI Mavic 4 <span class="purple">Pro</span></h1>
-                <p id="prgraph">Experience unparalleled flight performance with 8K camera capabilities, 40-minute flight time, and
-                     advanced AI obstacle avoidance technology. Perfect for professional photographers and content creators.</p>
-                     <div class="discount">
-                        <span id="price">$2,499</span>
-                     <span id="discount">$2,849</span>
-                     <span id="save">Save $350</span>
-                     </div>
-                     <p>Or pay in 4 interest-free payments of $624.75</p>
-                     <button id="card">Add To Card-$2.499</button>
-                     <button id="wishlist">Add To Wishlist</button>
+
+                <div class="hero-content">
+                    <div class="shipping-tags">
+                        <span>Professional</span>
+                        <span>In Stock</span>
+                        <span>Free Shipping</span>
                     </div>
-        </div>
-        <div class="clr"></div>
-    </div>
-    <!-- end hero -->
-     
-    <!-- start comparison table -->
-     <div class="coparisonTable" id="Specification">
-        <div class="tablecontainer">
-            <div class="tablehead">
-                <h2>How We <span class="purple">Compare</span> </h2>
-            <p>See why the DJI Mavic 4 Pro leads the professional drone market</p>
-            </div>
-            
-            <div class="Table">
-                <table>
-                    <thead>
-                 <tr>
-                    <td ><h3>Feature</h3></td>
-                    <td class="highlight" id="pro"><h3>DJI Mavic 4 Pro</h3>
-                    <span>Our Product</span></td>
-                    <td><h3>AirMaster Pro</h3>
-                    <span>Competitor A</span></td>
-                    <td><h3>FlightMax 4K</h3>
-                    <span>Competitor B</span></td>
-                    <td><h3>SkyHawk Elite</h3>
-                    <span>Competitor C</span></td>
-                 </tr>
-                    </thead>
-                    <tbody>
-                    <tr>
-                        
-          <td><span>Video Resolution</span> </td>
-          <td class="highlight"><span class="tag">8K/30fps</span></td>
-          <td><span>4K/30fps</span></td>
-          <td><span>4K/60fps</span></td>
-          <td><span>6K/30fps</span></td>
-        </tr>
 
-        <tr>
-          <td> <span>Photo Resolution</span></td>
-          <td class="highlight"><span class="tag">48MP</span></td>
-          <td><span>20MP</span></td>
-          <td><span>24MP</span></td>
-          <td><span>32MP</span></td>
-        </tr>
+                    <h1>DJI Mavic 4 <span class="purple">Pro</span></h1>
 
-        <tr>
-          <td> <span>Flight Time</span></td>
-          <td class="highlight"><span class="tag">40 minutes</span></td>
-          <td><span>28 minutes</span></td>
-          <td><span>34 minutes</span></td>
-          <td><span>31 minutes</span></td>
-        </tr>
+                    <p class="hero-description">
+                        Experience unparalleled flight performance with 8K camera capabilities, 40-minute flight time, and
+                        advanced AI obstacle avoidance technology. Perfect for professional photographers and content creators.
+                    </p>
 
-        <tr>
-          <td> <span>Max Range</span></td>
-          <td class="highlight"><span class="tag">10 km</span></td>
-          <td><span>7 km</span></td>
-          <td><span>11 km</span></td>
-          <td><span>6 km</span></td>
-        </tr>
+                    <div class="price-row">
+                        <span class="current-price">$2,499</span>
+                        <span class="old-price">$2,849</span>
+                        <span class="save-badge">Save $350</span>
+                    </div>
 
-        <tr>
-          <td><span>Max Speed</span></td>
-          <td class="highlight"><span class="tag">68 km/h</span></td>
-          <td><span>58 km/h</span></td>
-          <td><span>65 km/h</span></td>
-          <td><span>60 km/h</span></td>
-        </tr>
+                    <p class="installment-note">Or pay in 4 interest-free payments of $624.75</p>
 
-        <tr>
-          <td> <span>Obstacle Avoidance</span></td>
-          <td class="highlight"><span class="tag">360 AI</span></td>
-          <td class="red">Front/Back Only</td>
-          <td class="red">4-Direction</td>
-          <td class="red">Front/Back/Down</td>
-        </tr>
-
-        <tr>
-          <td><span> Weight</span></td>
-          <td class="highlight"><span class="tag">899g</span></td>
-          <td><span>1,240g</span></td>
-          <td><span>1,100g</span></td>
-          <td><span>1,350g</span></td>
-        </tr>
-
-        <tr>
-          <td><span> Weather Resistance</span></td>
-          <td class="highlight"><span class="tag">IPX4</span></td>
-          <td class="red"> None</td>
-          <td>IPX3</td>
-          <td class="red"> None</td>
-        </tr>
-
-        <tr>
-          <td><span> Price</span></td>
-          <td class="pro-price">$2,499</td>
-          <td class="highlightprice">$2,899</td>
-          <td class="highlightprice">$2,699</td>
-          <td class="highlightprice">$3,199</td>
-                    </tr>
-                    <tr class="tableheader">
-                      <td><span>Overall Rating</span></td>
-                      <td class="highligh-theader"><span>4.9/5</span></td>
-                      <td><span>4.1/5</span></td>
-                      <td><span>4.3/5</span></td>
-                      <td><span>3.9/5</span></td>
-                    </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-        <div class="winner-box">
-  <i class="fa-solid fa-trophy trophy"></i>
-  <div class="winner-text">
-    <strong>Winner: DJI Mavic 4 Pro</strong>
-    <p>Best performance, features, and value</p>
-  </div>
-</div>
-     </div>
-      <!-- end comparison table -->
-
-       <!--  start customer-reviews -->
-         <div class="cusomer-review" id="Rating&Reviews">
-          <p id="customer">What Our <span class="purple">Customers Say</span></p>
-          <p id="real">Real experiences from professional pilots and creators</p>
-          <div class="container">
-            <div class="review-summary">
-              <div class="card">
-                <div class="header">
-                <h3>4.9</h3>
-              
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i> 
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              
-              <p>Based on 2,847 reviews</p>
-              </div>
-                <table class="rating-table" >
-                  <tr>
-            <td class="star"> <span class="fa-solid fa-star"> </span>5</td>
-            <td class="rat"><div class="bar"><div class="fill" style="width:78%;"></div></div></td>
-            <td class="precentage">78%</td>
-          </tr>
-          <tr>
-             <td > <span class="fa-solid fa-star"> </span>4</td>
-            <td><div class="bar"><div class="fill " style="width: 15%;"  ></div></div></td>
-            <td>15%</td>
-          </tr>
-          <tr>
-             <td > <span class="fa-solid fa-star"> </span>3</td>
-            <td><div class="bar"><div class="fill" style="width:5%;"></div></div></td>
-            <td>5%</td>
-          </tr>
-          <tr>
-            <td > <span class="fa-solid fa-star"> </span>2</td>
-            <td><div class="bar"><div class="fill" style="width:1.5%;"></div></div></td>
-            <td>1.5%</td>
-          </tr>
-          <tr>
-             <td > <span class="fa-solid fa-star"> </span>1</td>
-            <td><div class="bar"><div class="fill" style="width:0.5%;"></div></div></td>
-            <td>0.5%</td>
-          </tr>
-        </table>
-        <div class="summary">
-          <div>
-           <span>96%</span>
-            <p>Would recommend</p>
-          </div>
-          <div>
-            <span>4.8</span>
-            <p>Quality rating</p>
-          </div>
-              </div>
-              
-              
-        </div>
-              
-        </div>
-        <div class="right-section">
-          <div class="review-card">
-        <div class="review-header">
-          <div class="left">
-            <img src="./imag/photo_2025-12-17_23-07-37.jpg" alt="">
-            <div>
-              <h3>Thomas Anderson</h3>
-              <p>Real Estate Agent</p>
-              <div class="card-stars" >
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i> 
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                 <span>5.0</span></div>
-            </div>
-            
-          </div>
-          <div class="right">
-            <span class="badge">Verified Purchase</span>
-            <span class="date">2 months ago</span>
-          </div>
-        </div>
-
-        
-        <p class="review-text">
-           "As a real estate professional, the DJI Mavic 4 Pro gives me 
-           the edge I need. The automated flight modes make it incredibly
-            easy to capture perfect property shots every time.
-             My clients are always impressed with the footage quality."
-        </p>
-      </div>
-      <div class="review-card">
-        <div class="review-header">
-          <div class="left">
-            <img src="./imag/photo_2025-12-17_23-07-43.jpg" alt="">
-            <div>
-              <h3>Thomas Anderson</h3>
-              <p>Real Estate Agent</p>
-              <div class="card-stars" >
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i> 
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                 <span>5.0</span></div>
-            </div>
-            
-          </div>
-          <div class="right">
-            <span class="badge">Verified Purchase</span>
-            <span class="date">2 months ago</span>
-          </div>
-        </div>
-
-        
-        <p class="review-text">
-           "As a real estate professional, the DJI Mavic 4 Pro gives me 
-           the edge I need. The automated flight modes make it incredibly
-            easy to capture perfect property shots every time.
-             My clients are always impressed with the footage quality."
-        </p>
-      </div>
-      <div class="review-card">
-        <div class="review-header">
-          <div class="left">
-            <img src="./imag/photo_2025-12-17_23-07-46.jpg" alt="">
-            <div>
-              <h3>Thomas Anderson</h3>
-              <p>Real Estate Agent</p>
-              <div class="card-stars" >
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i> 
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                 <span>5.0</span></div>
-            </div>
-            
-          </div>
-          <div class="right">
-            <span class="badge">Verified Purchase</span>
-            <span class="date">2 months ago</span>
-          </div>
-        </div>
-
-        
-        <p class="review-text">
-           "As a real estate professional, the DJI Mavic 4 Pro gives me 
-           the edge I need. The automated flight modes make it incredibly
-            easy to capture perfect property shots every time.
-             My clients are always impressed with the footage quality."
-        </p>
-      </div>
-      <div class="review-card">
-        <div class="review-header">
-          <div class="left">
-            <img src="./imag/photo_2025-12-17_23-07-30.jpg" alt="">
-            <div>
-              <h3>Thomas Anderson</h3>
-              <p>Real Estate Agent</p>
-              <div class="card-stars" >
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i> 
-                <i class="fa-solid fa-star" id="stars"></i>
-                <i class="fa-solid fa-star" id="stars"></i>
-                 <span>5.0</span></div>
-            </div>
-            
-          </div>
-          <div class="right">
-            <span class="badge">Verified Purchase</span>
-            <span class="date">2 months ago</span>
-          </div>
-        </div>
-
-        
-        <p class="review-text">
-           "As a real estate professional, the DJI Mavic 4 Pro gives me 
-           the edge I need. The automated flight modes make it incredibly
-            easy to capture perfect property shots every time.
-             My clients are always impressed with the footage quality."
-        </p>
-
-      </div>
-      <div class="load-button"> <button class="load-more">Load More Reviews</button></div>
-      
-           </div>
-         </div >
-         <div class="clr"></div>
-         </div>
-         
-
-         <!--  end customer-reviews -->
-          
-
-          <!-- start Complete Your Setup -->
-          <div class="setup-section" id="Related Product">
-    <h2 class="section-title">Complete Your <span class="purple">Setup</span></h2>
-    <p class="section-subtitle">Essential accessories and complementary products</p>
-
-    <div class="cards-container">
-
-        <div class="card">
-            <div class="accessory-tag">Accessory</div>
-            <img src="./imag/photo_2025-12-17_23-08-03.jpg" alt="" class="card-img">
-            <div class="card-content">
-                <h3 class="product-title">Pro Controller</h3>
-                <p class="product-description">Enhanced remote with 7" HD display and extended battery life</p>
-                <div class="product-footer">
-                    <span class="price">$599</span>
-                    <button class="add-to-cart-btn">Add to Cart</button>
+                    <div class="hero-actions">
+                        <button type="button" class="btn-primary-action">Add To Cart - $2,499</button>
+                        <button type="button" class="btn-secondary-action">Add To Wishlist</button>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="card">
-            <div class="essential-tag">Essential</div>
-            <img src="./imag/photo_2025-12-17_23-08-06.jpg" alt="" class="card-img">
-            <div class="card-content">
-                <h3 class="product-title">Travel Case</h3>
-                <p class="product-description">Waterproof aluminum case with custom foam inserts for safe</p>
-                <div class="product-footer">
-                    <span class="price">$299</span>
-                    <button class="add-to-cart-btn">Add to Cart</button>
+        </section>
+
+        <!-- Comparison Table Section -->
+        <section class="comparison-section" id="Specification">
+            <div class="container">
+                <div class="section-header">
+                    <h2>How We <span class="purple">Compare</span></h2>
+                    <p>See why the DJI Mavic 4 Pro leads the professional drone market</p>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="spec-table">
+                        <thead>
+                            <tr>
+                                <th><h3>Feature</h3></th>
+                                <th class="highlight-col highlight-top">
+                                    <h3>DJI Mavic 4 Pro</h3>
+                                    <span>Our Product</span>
+                                </th>
+                                <th>
+                                    <h3>AirMaster Pro</h3>
+                                    <span>Competitor A</span>
+                                </th>
+                                <th>
+                                    <h3>FlightMax 4K</h3>
+                                    <span>Competitor B</span>
+                                </th>
+                                <th>
+                                    <h3>SkyHawk Elite</h3>
+                                    <span>Competitor C</span>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Video Resolution</td>
+                                <td class="highlight-col"><span class="tag">8K/30fps</span></td>
+                                <td>4K/30fps</td>
+                                <td>4K/60fps</td>
+                                <td>6K/30fps</td>
+                            </tr>
+                            <tr>
+                                <td>Photo Resolution</td>
+                                <td class="highlight-col"><span class="tag">48MP</span></td>
+                                <td>20MP</td>
+                                <td>24MP</td>
+                                <td>32MP</td>
+                            </tr>
+                            <tr>
+                                <td>Flight Time</td>
+                                <td class="highlight-col"><span class="tag">40 minutes</span></td>
+                                <td>28 minutes</td>
+                                <td>34 minutes</td>
+                                <td>31 minutes</td>
+                            </tr>
+                            <tr>
+                                <td>Max Range</td>
+                                <td class="highlight-col"><span class="tag">10 km</span></td>
+                                <td>7 km</td>
+                                <td>11 km</td>
+                                <td>6 km</td>
+                            </tr>
+                            <tr>
+                                <td>Max Speed</td>
+                                <td class="highlight-col"><span class="tag">68 km/h</span></td>
+                                <td>58 km/h</td>
+                                <td>65 km/h</td>
+                                <td>60 km/h</td>
+                            </tr>
+                            <tr>
+                                <td>Obstacle Avoidance</td>
+                                <td class="highlight-col"><span class="tag">360 AI</span></td>
+                                <td class="status-warn">Front/Back Only</td>
+                                <td class="status-warn">4-Direction</td>
+                                <td class="status-warn">Front/Back/Down</td>
+                            </tr>
+                            <tr>
+                                <td>Weight</td>
+                                <td class="highlight-col"><span class="tag">899g</span></td>
+                                <td>1,240g</td>
+                                <td>1,100g</td>
+                                <td>1,350g</td>
+                            </tr>
+                            <tr>
+                                <td>Weather Resistance</td>
+                                <td class="highlight-col"><span class="tag">IPX4</span></td>
+                                <td class="status-warn">None</td>
+                                <td>IPX3</td>
+                                <td class="status-warn">None</td>
+                            </tr>
+                            <tr>
+                                <td>Price</td>
+                                <td class="highlight-col pro-price">$2,499</td>
+                                <td class="comp-price">$2,899</td>
+                                <td class="comp-price">$2,699</td>
+                                <td class="comp-price">$3,199</td>
+                            </tr>
+                            <tr class="rating-row">
+                                <td>Overall Rating</td>
+                                <td class="highlight-col highlight-bottom">4.9/5</td>
+                                <td>4.1/5</td>
+                                <td>4.3/5</td>
+                                <td>3.9/5</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="winner-box">
+                    <i class="fa-solid fa-trophy trophy" aria-hidden="true"></i>
+                    <div class="winner-text">
+                        <strong>Winner: DJI Mavic 4 Pro</strong>
+                        <p>Best performance, features, and value</p>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="card">
-            <div class="power-tag">Battery Kit</div>
-            <img src="./imag/photo_2025-12-17_23-08-09.jpg" alt="" class="card-img">
-            <div class="card-content">
-                <h3 class="product-title">Pro Controller</h3>
-                <p class="product-description">Enhanced remote with 7" HD display and extended battery life</p>
-                <div class="product-footer">
-                    <span class="price">$599</span>
-                    <button class="add-to-cart-btn">Add to Cart</button>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="reviews-section" id="RatingReviews">
+            <div class="container">
+                <div class="section-header">
+                    <h2>What Our <span class="purple">Customers Say</span></h2>
+                    <p>Real experiences from professional pilots and creators</p>
+                </div>
+
+                <div class="reviews-layout">
+                    <aside class="review-summary">
+                        <div class="summary-card">
+                            <div class="summary-header">
+                                <h3>4.9</h3>
+                                <div class="stars-row" aria-label="4.9 out of 5 stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p>Based on 2,847 reviews</p>
+                            </div>
+
+                            <table class="rating-table">
+                                <tbody>
+                                    <tr>
+                                        <td class="star-label"><i class="fa-solid fa-star"></i> 5</td>
+                                        <td class="bar-cell"><div class="bar"><div class="fill" style="width: 78%;"></div></div></td>
+                                        <td class="percent-label">78%</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="star-label"><i class="fa-solid fa-star"></i> 4</td>
+                                        <td class="bar-cell"><div class="bar"><div class="fill" style="width: 15%;"></div></div></td>
+                                        <td class="percent-label">15%</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="star-label"><i class="fa-solid fa-star"></i> 3</td>
+                                        <td class="bar-cell"><div class="bar"><div class="fill" style="width: 5%;"></div></div></td>
+                                        <td class="percent-label">5%</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="star-label"><i class="fa-solid fa-star"></i> 2</td>
+                                        <td class="bar-cell"><div class="bar"><div class="fill" style="width: 1.5%;"></div></div></td>
+                                        <td class="percent-label">1.5%</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="star-label"><i class="fa-solid fa-star"></i> 1</td>
+                                        <td class="bar-cell"><div class="bar"><div class="fill" style="width: 0.5%;"></div></div></td>
+                                        <td class="percent-label">0.5%</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <div class="summary-metrics">
+                                <div>
+                                    <span>96%</span>
+                                    <p>Would recommend</p>
+                                </div>
+                                <div>
+                                    <span>4.8</span>
+                                    <p>Quality rating</p>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="reviews-list">
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <img src="./photo_2025-12-17_23-07-37.jpg" alt="Thomas Anderson">
+                                    <div>
+                                        <h3>Thomas Anderson</h3>
+                                        <p>Real Estate Agent</p>
+                                        <div class="card-stars">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <span>5.0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-meta">
+                                    <span class="badge">Verified Purchase</span>
+                                    <span class="date">2 months ago</span>
+                                </div>
+                            </div>
+                            <p class="review-text">
+                                "As a real estate professional, the DJI Mavic 4 Pro gives me the edge I need. The automated flight modes make it incredibly easy to capture perfect property shots every time. My clients are always impressed with the footage quality."
+                            </p>
+                        </article>
+
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <img src="./photo_2025-12-17_23-07-43.jpg" alt="David Miller">
+                                    <div>
+                                        <h3>David Miller</h3>
+                                        <p>Aerial Cinematographer</p>
+                                        <div class="card-stars">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <span>5.0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-meta">
+                                    <span class="badge">Verified Purchase</span>
+                                    <span class="date">2 months ago</span>
+                                </div>
+                            </div>
+                            <p class="review-text">
+                                "The 8K image clarity and 40-minute flight time save hours on location shoots. Obstacle sensing feels reliable even in tighter environments."
+                            </p>
+                        </article>
+
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <img src="./photo_2025-12-17_23-07-46.jpg" alt="Daniel Carter">
+                                    <div>
+                                        <h3>Daniel Carter</h3>
+                                        <p>Content Creator</p>
+                                        <div class="card-stars">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <span>5.0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-meta">
+                                    <span class="badge">Verified Purchase</span>
+                                    <span class="date">1 month ago</span>
+                                </div>
+                            </div>
+                            <p class="review-text">
+                                "Compact enough to pack quickly for travel while delivering crisp detail and smooth stabilization across outdoor scenes."
+                            </p>
+                        </article>
+
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <img src="./photo_2025-12-17_23-07-30.jpg" alt="Marcus Brooks">
+                                    <div>
+                                        <h3>Marcus Brooks</h3>
+                                        <p>Survey &amp; Inspection Lead</p>
+                                        <div class="card-stars">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <span>5.0</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="review-meta">
+                                    <span class="badge">Verified Purchase</span>
+                                    <span class="date">3 weeks ago</span>
+                                </div>
+                            </div>
+                            <p class="review-text">
+                                "Strong range, dependable battery endurance, and practical weather resistance make day-to-day field work much smoother."
+                            </p>
+                        </article>
+
+                        <div class="load-button">
+                            <button type="button" class="load-more">Load More Reviews</button>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="card">
-            <div class="Safety-Kit">Safety</div>
-            <img src="./imag/photo_2025-12-17_23-07-56.jpg" alt="" class="card-img">
-            <div class="card-content">
-                <h3 class="product-title">Safety Kit</h3>
-                <p class="product-description">3 additional batteries with charging hub for extended flights</p>
-                <div class="product-footer">
-                    <span class="price">$449</span>
-                    <button class="add-to-cart-btn">Add to Cart</button>
+        </section>
+
+        <!-- Complete Your Setup Section -->
+        <section class="setup-section" id="RelatedProduct">
+            <div class="container">
+                <h2 class="section-title">Complete Your <span class="purple">Setup</span></h2>
+                <p class="section-subtitle">Essential accessories and complementary products</p>
+
+                <div class="cards-container">
+                    <div class="product-card">
+                        <span class="tag-badge tag-accessory">Accessory</span>
+                        <img src="./photo_2025-12-17_23-08-03.jpg" alt="Pro Controller" class="card-img">
+                        <div class="card-content">
+                            <h3 class="product-title">Pro Controller</h3>
+                            <p class="product-description">Enhanced remote with 7" HD display and extended battery life</p>
+                            <div class="product-footer">
+                                <span class="price">$599</span>
+                                <button type="button" class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="tag-badge tag-essential">Essential</span>
+                        <img src="./photo_2025-12-17_23-08-06.jpg" alt="Travel Case" class="card-img">
+                        <div class="card-content">
+                            <h3 class="product-title">Travel Case</h3>
+                            <p class="product-description">Waterproof aluminum case with custom foam inserts for safe transport</p>
+                            <div class="product-footer">
+                                <span class="price">$299</span>
+                                <button type="button" class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="tag-badge tag-power">Battery Kit</span>
+                        <img src="./photo_2025-12-17_23-07-52.jpg" alt="Flight Battery Kit" class="card-img">
+                        <div class="card-content">
+                            <h3 class="product-title">Flight Battery Kit</h3>
+                            <p class="product-description">Extra intelligent flight batteries and charging hub for longer sessions</p>
+                            <div class="product-footer">
+                                <span class="price">$379</span>
+                                <button type="button" class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="tag-badge tag-safety">Safety</span>
+                        <img src="./photo_2025-12-17_23-07-56.jpg" alt="Safety Kit" class="card-img">
+                        <div class="card-content">
+                            <h3 class="product-title">Safety Kit</h3>
+                            <p class="product-description">Protective accessories and spare flight essentials for secure operation</p>
+                            <div class="product-footer">
+                                <span class="price">$449</span>
+                                <button type="button" class="add-to-cart-btn">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="button" class="accessories-button">View All Accessories</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>DJI</h3>
+                <p>
+                    Leading the future of aerial technology with innovative drone solutions for professionals and enthusiasts worldwide.
+                </p>
+                <div class="social-links">
+                    <a class="facebook" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a class="twitter" href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a class="insta" href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a class="youtube" href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                 </div>
             </div>
+
+            <div class="footer-col">
+                <h4>Products</h4>
+                <span>DJI Mavic 4 Pro</span>
+                <span>DJI Mini</span>
+                <span>DJI Enterprise</span>
+                <span>Accessories</span>
+                <span>Software</span>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <span>Help Center</span>
+                <span>User Manual</span>
+                <span>Firmware Updates</span>
+                <span>Warranty</span>
+                <span>Contact Support</span>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <span>About Us</span>
+                <span>Careers</span>
+                <span>Press</span>
+                <span>Partners</span>
+                <span>Investors</span>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; 2025 DJI. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+            <div class="payment-icons">
+                <img src="./photo_2025-12-17_23-08-22.jpg" alt="Payment Method 1">
+                <img src="./photo_2025-12-17_23-08-24.jpg" alt="Payment Method 2">
+                <img src="./photo_2025-12-17_23-08-26.jpg" alt="Payment Method 3" id="img-one">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
         </div>
       </div>
       
